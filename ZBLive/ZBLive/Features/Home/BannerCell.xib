@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="Bn1-00-001" customClass="BannerCell" customModule="ZBLive" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="361.0" height="174.0"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="361.0" height="174.0"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Bn1-00-002" customClass="CoverView" customModule="ZBLive" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="361.0" height="174.0"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Bn1-00-003">
+                                <rect key="frame" x="0.0" y="122.0" width="361.0" height="52.0"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="標題" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bn1-00-004">
+                                        <rect key="frame" x="12.0" y="6.0" width="337.0" height="20.5"/>
+                                        <fontDescription key="fontDescription" style="headline"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="主播" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bn1-00-005">
+                                        <rect key="frame" x="12.0" y="28.5" width="337.0" height="16.0"/>
+                                        <fontDescription key="fontDescription" style="caption1"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="0" alpha="0.4" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="Bn1-00-004" firstAttribute="top" secondItem="Bn1-00-003" secondAttribute="top" constant="6" id="Bn1-00-006"/>
+                                    <constraint firstItem="Bn1-00-004" firstAttribute="leading" secondItem="Bn1-00-003" secondAttribute="leading" constant="12" id="Bn1-00-007"/>
+                                    <constraint firstAttribute="trailing" secondItem="Bn1-00-004" secondAttribute="trailing" constant="12" id="Bn1-00-008"/>
+                                    <constraint firstItem="Bn1-00-005" firstAttribute="top" secondItem="Bn1-00-004" secondAttribute="bottom" constant="2" id="Bn1-00-009"/>
+                                    <constraint firstItem="Bn1-00-005" firstAttribute="leading" secondItem="Bn1-00-004" secondAttribute="leading" id="Bn1-00-010"/>
+                                    <constraint firstItem="Bn1-00-005" firstAttribute="trailing" secondItem="Bn1-00-004" secondAttribute="trailing" id="Bn1-00-011"/>
+                                    <constraint firstAttribute="bottom" secondItem="Bn1-00-005" secondAttribute="bottom" constant="8" id="Bn1-00-012"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <constraints>
+                            <constraint firstItem="Bn1-00-003" firstAttribute="leading" secondItem="Bn1-00-002" secondAttribute="leading" id="Bn1-00-013"/>
+                            <constraint firstItem="Bn1-00-003" firstAttribute="trailing" secondItem="Bn1-00-002" secondAttribute="trailing" id="Bn1-00-014"/>
+                            <constraint firstItem="Bn1-00-003" firstAttribute="bottom" secondItem="Bn1-00-002" secondAttribute="bottom" id="Bn1-00-015"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="Bn1-00-020"/>
+            <constraints>
+                <constraint firstItem="Bn1-00-002" firstAttribute="top" secondItem="Bn1-00-001" secondAttribute="top" id="Bn1-00-016"/>
+                <constraint firstItem="Bn1-00-002" firstAttribute="leading" secondItem="Bn1-00-001" secondAttribute="leading" id="Bn1-00-017"/>
+                <constraint firstItem="Bn1-00-002" firstAttribute="bottom" secondItem="Bn1-00-001" secondAttribute="bottom" id="Bn1-00-018"/>
+                <constraint firstItem="Bn1-00-002" firstAttribute="trailing" secondItem="Bn1-00-001" secondAttribute="trailing" id="Bn1-00-019"/>
+            </constraints>
+            <size key="customSize" width="361" height="174"/>
+            <connections>
+                <outlet property="coverView" destination="Bn1-00-002" id="Bn1-00-021"/>
+                <outlet property="titleLabel" destination="Bn1-00-004" id="Bn1-00-022"/>
+                <outlet property="streamerLabel" destination="Bn1-00-005" id="Bn1-00-023"/>
+            </connections>
+            <point key="canvasLocation" x="0" y="0"/>
+        </collectionViewCell>
+    </objects>
+</document>

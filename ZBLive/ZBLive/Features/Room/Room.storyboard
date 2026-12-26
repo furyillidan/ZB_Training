@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Rm1-00-001">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Room View Controller-->
+        <scene sceneID="Rm1-01-019">
+            <objects>
+                <viewController id="Rm1-00-001" customClass="RoomViewController" customModule="ZBLive" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Rm1-00-002">
+                        <rect key="frame" x="0.0" y="0.0" width="393.0" height="852.0"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-004">
+                                <rect key="frame" x="0.0" y="59.0" width="393.0" height="759.0"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" clipsSubviews="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-005">
+                                        <rect key="frame" x="0.0" y="0.0" width="393.0" height="221.0"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-006" customClass="PlayerView" customModule="ZBLive" customModuleProvider="target">
+                                                <rect key="frame" x="0.0" y="0.0" width="393.0" height="221.0"/>
+                                            </view>
+                                            <view contentMode="scaleToFill" clipsSubviews="YES" userInteractionEnabled="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-007" customClass="DanmakuView" customModule="ZBLive" customModuleProvider="target">
+                                                <rect key="frame" x="0.0" y="0.0" width="393.0" height="221.0"/>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-008">
+                                                <rect key="frame" x="0.0" y="0.0" width="393.0" height="221.0"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-010">
+                                                        <rect key="frame" x="4.0" y="4.0" width="44.0" height="44.0"/>
+                                                        <accessibility key="accessibilityConfiguration" label="關閉"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" constant="44" id="Rm1-00-031"/>
+                                                            <constraint firstAttribute="height" constant="44" id="Rm1-00-032"/>
+                                                        </constraints>
+                                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <state key="normal" image="xmark" catalog="system"/>
+                                                        <connections>
+                                                            <action selector="closeTapped:" destination="Rm1-00-001" eventType="touchUpInside" id="Rm1-00-033"/>
+                                                        </connections>
+                                                    </button>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" horizontalCompressionResistancePriority="740" text="標題" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-011">
+                                                        <rect key="frame" x="52.0" y="15.0" width="329.0" height="21.0"/>
+                                                        <fontDescription key="fontDescription" style="headline"/>
+                                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-012">
+                                                        <rect key="frame" x="166.0" y="80.0" width="60.0" height="60.0"/>
+                                                        <accessibility key="accessibilityConfiguration" label="暫停"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" constant="60" id="Rm1-00-034"/>
+                                                            <constraint firstAttribute="height" constant="60" id="Rm1-00-035"/>
+                                                        </constraints>
+                                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <state key="normal" image="pause.fill" catalog="system"/>
+                                                        <connections>
+                                                            <action selector="playTapped:" destination="Rm1-00-001" eventType="touchUpInside" id="Rm1-00-036"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-014">
+                                                        <rect key="frame" x="297.0" y="173.0" width="44.0" height="44.0"/>
+                                                        <accessibility key="accessibilityConfiguration" label="關閉彈幕"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" constant="44" id="Rm1-00-037"/>
+                                                            <constraint firstAttribute="height" constant="44" id="Rm1-00-038"/>
+                                                        </constraints>
+                                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <state key="normal" image="text.bubble.fill" catalog="system"/>
+                                                        <connections>
+                                                            <action selector="danmakuTapped:" destination="Rm1-00-001" eventType="touchUpInside" id="Rm1-00-039"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-015">
+                                                        <rect key="frame" x="345.0" y="173.0" width="44.0" height="44.0"/>
+                                                        <accessibility key="accessibilityConfiguration" label="全螢幕"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" constant="44" id="Rm1-00-040"/>
+                                                            <constraint firstAttribute="height" constant="44" id="Rm1-00-041"/>
+                                                        </constraints>
+                                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <state key="normal" image="arrow.up.left.and.arrow.down.right" catalog="system"/>
+                                                        <connections>
+                                                            <action selector="fullscreenTapped:" destination="Rm1-00-001" eventType="touchUpInside" id="Rm1-00-042"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                                <color key="backgroundColor" white="0" alpha="0.35" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <constraints>
+                                                    <constraint firstItem="Rm1-00-010" firstAttribute="top" secondItem="Rm1-00-008" secondAttribute="top" constant="4" id="Rm1-00-043"/>
+                                                    <constraint firstItem="Rm1-00-010" firstAttribute="leading" secondItem="Rm1-00-008" secondAttribute="leading" constant="4" id="Rm1-00-044"/>
+                                                    <constraint firstItem="Rm1-00-011" firstAttribute="leading" secondItem="Rm1-00-010" secondAttribute="trailing" constant="4" id="Rm1-00-045"/>
+                                                    <constraint firstItem="Rm1-00-011" firstAttribute="centerY" secondItem="Rm1-00-010" secondAttribute="centerY" id="Rm1-00-046"/>
+                                                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="Rm1-00-011" secondAttribute="trailing" constant="12" id="Rm1-00-047"/>
+                                                    <constraint firstItem="Rm1-00-012" firstAttribute="centerX" secondItem="Rm1-00-008" secondAttribute="centerX" id="Rm1-00-048"/>
+                                                    <constraint firstItem="Rm1-00-012" firstAttribute="centerY" secondItem="Rm1-00-008" secondAttribute="centerY" id="Rm1-00-049"/>
+                                                    <constraint firstAttribute="bottom" secondItem="Rm1-00-015" secondAttribute="bottom" constant="4" id="Rm1-00-050"/>
+                                                    <constraint firstAttribute="trailing" secondItem="Rm1-00-015" secondAttribute="trailing" constant="4" id="Rm1-00-051"/>
+                                                    <constraint firstItem="Rm1-00-014" firstAttribute="centerY" secondItem="Rm1-00-015" secondAttribute="centerY" id="Rm1-00-052"/>
+                                                    <constraint firstItem="Rm1-00-015" firstAttribute="leading" secondItem="Rm1-00-014" secondAttribute="trailing" constant="4" id="Rm1-00-053"/>
+                                                </constraints>
+                                            </view>
+                                            <activityIndicatorView opaque="NO" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-016">
+                                                <rect key="frame" x="178.0" y="92.0" width="37.0" height="37.0"/>
+                                                <color key="color" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            </activityIndicatorView>
+                                            <stackView hidden="YES" opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-017">
+                                                <rect key="frame" x="76.0" y="80.0" width="240.0" height="62.0"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="無法播放" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-018">
+                                                        <rect key="frame" x="0.0" y="0.0" width="240.0" height="20.0"/>
+                                                        <fontDescription key="fontDescription" style="subheadline"/>
+                                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-019">
+                                                        <rect key="frame" x="0.0" y="28.0" width="240.0" height="34.0"/>
+                                                        <state key="normal" title="重試"/>
+                                                        <connections>
+                                                            <action selector="retryTapped:" destination="Rm1-00-001" eventType="touchUpInside" id="Rm1-00-054"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" secondItem="Rm1-00-005" secondAttribute="height" multiplier="16:9" priority="999" id="Rm1-00-055"/>
+                                            <constraint firstItem="Rm1-00-006" firstAttribute="top" secondItem="Rm1-00-005" secondAttribute="top" id="Rm1-00-056"/>
+                                            <constraint firstItem="Rm1-00-006" firstAttribute="leading" secondItem="Rm1-00-005" secondAttribute="leading" id="Rm1-00-057"/>
+                                            <constraint firstItem="Rm1-00-006" firstAttribute="bottom" secondItem="Rm1-00-005" secondAttribute="bottom" id="Rm1-00-058"/>
+                                            <constraint firstItem="Rm1-00-006" firstAttribute="trailing" secondItem="Rm1-00-005" secondAttribute="trailing" id="Rm1-00-059"/>
+                                            <constraint firstItem="Rm1-00-007" firstAttribute="top" secondItem="Rm1-00-005" secondAttribute="top" id="Rm1-00-060"/>
+                                            <constraint firstItem="Rm1-00-007" firstAttribute="leading" secondItem="Rm1-00-005" secondAttribute="leading" id="Rm1-00-061"/>
+                                            <constraint firstItem="Rm1-00-007" firstAttribute="bottom" secondItem="Rm1-00-005" secondAttribute="bottom" id="Rm1-00-062"/>
+                                            <constraint firstItem="Rm1-00-007" firstAttribute="trailing" secondItem="Rm1-00-005" secondAttribute="trailing" id="Rm1-00-063"/>
+                                            <constraint firstItem="Rm1-00-008" firstAttribute="top" secondItem="Rm1-00-005" secondAttribute="top" id="Rm1-00-064"/>
+                                            <constraint firstItem="Rm1-00-008" firstAttribute="leading" secondItem="Rm1-00-005" secondAttribute="leading" id="Rm1-00-065"/>
+                                            <constraint firstItem="Rm1-00-008" firstAttribute="bottom" secondItem="Rm1-00-005" secondAttribute="bottom" id="Rm1-00-066"/>
+                                            <constraint firstItem="Rm1-00-008" firstAttribute="trailing" secondItem="Rm1-00-005" secondAttribute="trailing" id="Rm1-00-067"/>
+                                            <constraint firstItem="Rm1-00-016" firstAttribute="centerX" secondItem="Rm1-00-005" secondAttribute="centerX" id="Rm1-00-068"/>
+                                            <constraint firstItem="Rm1-00-016" firstAttribute="centerY" secondItem="Rm1-00-005" secondAttribute="centerY" id="Rm1-00-069"/>
+                                            <constraint firstItem="Rm1-00-017" firstAttribute="centerX" secondItem="Rm1-00-005" secondAttribute="centerX" id="Rm1-00-070"/>
+                                            <constraint firstItem="Rm1-00-017" firstAttribute="centerY" secondItem="Rm1-00-005" secondAttribute="centerY" id="Rm1-00-071"/>
+                                            <constraint firstAttribute="width" relation="greaterThanOrEqual" secondItem="Rm1-00-017" secondAttribute="width" constant="80" id="Rm1-00-072"/>
+                                        </constraints>
+                                        <connections>
+                                            <outletCollection property="gestureRecognizers" destination="Rm1-00-030" appends="YES" id="Rm1-00-073"/>
+                                        </connections>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-020">
+                                        <rect key="frame" x="0.0" y="221.0" width="393.0" height="538.0"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="249" axis="vertical" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-022">
+                                                <rect key="frame" x="16.0" y="12.0" width="260.0" height="38.0"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="主播" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-023">
+                                                        <rect key="frame" x="0.0" y="0.0" width="260.0" height="20.5"/>
+                                                        <fontDescription key="fontDescription" style="headline"/>
+                                                        <color key="textColor" systemColor="labelColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="人數" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-024">
+                                                        <rect key="frame" x="0.0" y="22.5" width="260.0" height="16.0"/>
+                                                        <fontDescription key="fontDescription" style="caption1"/>
+                                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                            <button opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="252" horizontalCompressionResistancePriority="760" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-025">
+                                                <rect key="frame" x="297.0" y="16.0" width="80.0" height="30.0"/>
+                                                <state key="normal" title="追蹤"/>
+                                                <connections>
+                                                    <action selector="followTapped:" destination="Rm1-00-001" eventType="touchUpInside" id="Rm1-00-074"/>
+                                                </connections>
+                                            </button>
+                                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" keyboardDismissMode="onDrag" dataMode="prototypes" style="plain" separatorStyle="none" allowsSelection="NO" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" sectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-026">
+                                                <rect key="frame" x="0.0" y="62.0" width="393.0" height="434.0"/>
+                                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                            </tableView>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-027">
+                                                <rect key="frame" x="0.0" y="496.0" width="393.0" height="52.0"/>
+                                                <subviews>
+                                                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="說點什麼…" textAlignment="natural" adjustsFontForContentSizeCategory="YES" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-028">
+                                                        <rect key="frame" x="16.0" y="8.0" width="305.0" height="36.0"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="36" id="Rm1-00-075"/>
+                                                        </constraints>
+                                                        <fontDescription key="fontDescription" style="body"/>
+                                                        <textInputTraits key="textInputTraits" returnKeyType="send" enablesReturnKeyAutomatically="YES"/>
+                                                    </textField>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Rm1-00-029">
+                                                        <rect key="frame" x="333.0" y="4.0" width="44.0" height="44.0"/>
+                                                        <accessibility key="accessibilityConfiguration" label="送出"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" constant="44" id="Rm1-00-076"/>
+                                                            <constraint firstAttribute="height" constant="44" id="Rm1-00-077"/>
+                                                        </constraints>
+                                                        <state key="normal" image="paperplane.fill" catalog="system"/>
+                                                        <connections>
+                                                            <action selector="sendTapped:" destination="Rm1-00-001" eventType="touchUpInside" id="Rm1-00-078"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                                <color key="backgroundColor" systemColor="secondarySystemBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstItem="Rm1-00-028" firstAttribute="leading" secondItem="Rm1-00-027" secondAttribute="leading" constant="16" id="Rm1-00-079"/>
+                                                    <constraint firstItem="Rm1-00-028" firstAttribute="top" secondItem="Rm1-00-027" secondAttribute="top" constant="8" id="Rm1-00-080"/>
+                                                    <constraint firstAttribute="bottom" secondItem="Rm1-00-028" secondAttribute="bottom" constant="8" id="Rm1-00-081"/>
+                                                    <constraint firstItem="Rm1-00-029" firstAttribute="leading" secondItem="Rm1-00-028" secondAttribute="trailing" constant="8" id="Rm1-00-082"/>
+                                                    <constraint firstAttribute="trailing" secondItem="Rm1-00-029" secondAttribute="trailing" constant="12" id="Rm1-00-083"/>
+                                                    <constraint firstItem="Rm1-00-029" firstAttribute="centerY" secondItem="Rm1-00-028" secondAttribute="centerY" id="Rm1-00-084"/>
+                                                </constraints>
+                                            </view>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstItem="Rm1-00-022" firstAttribute="top" secondItem="Rm1-00-020" secondAttribute="top" constant="12" id="Rm1-00-085"/>
+                                            <constraint firstItem="Rm1-00-022" firstAttribute="leading" secondItem="Rm1-00-020" secondAttribute="leading" constant="16" id="Rm1-00-086"/>
+                                            <constraint firstItem="Rm1-00-025" firstAttribute="leading" secondItem="Rm1-00-022" secondAttribute="trailing" constant="12" id="Rm1-00-087"/>
+                                            <constraint firstAttribute="trailing" secondItem="Rm1-00-025" secondAttribute="trailing" constant="16" id="Rm1-00-088"/>
+                                            <constraint firstItem="Rm1-00-025" firstAttribute="centerY" secondItem="Rm1-00-022" secondAttribute="centerY" id="Rm1-00-089"/>
+                                            <constraint firstItem="Rm1-00-026" firstAttribute="top" secondItem="Rm1-00-022" secondAttribute="bottom" constant="12" id="Rm1-00-090"/>
+                                            <constraint firstItem="Rm1-00-026" firstAttribute="leading" secondItem="Rm1-00-020" secondAttribute="leading" id="Rm1-00-091"/>
+                                            <constraint firstItem="Rm1-00-026" firstAttribute="trailing" secondItem="Rm1-00-020" secondAttribute="trailing" id="Rm1-00-092"/>
+                                            <constraint firstItem="Rm1-00-027" firstAttribute="top" secondItem="Rm1-00-026" secondAttribute="bottom" id="Rm1-00-093"/>
+                                            <constraint firstItem="Rm1-00-027" firstAttribute="leading" secondItem="Rm1-00-020" secondAttribute="leading" id="Rm1-00-094"/>
+                                            <constraint firstItem="Rm1-00-027" firstAttribute="trailing" secondItem="Rm1-00-020" secondAttribute="trailing" id="Rm1-00-095"/>
+                                            <constraint firstItem="Rm1-00-027" firstAttribute="bottom" secondItem="Rm1-00-020" secondAttribute="bottom" id="Rm1-00-096"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Rm1-00-003"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Rm1-00-004" firstAttribute="top" secondItem="Rm1-00-003" secondAttribute="top" id="Rm1-00-098"/>
+                            <constraint firstItem="Rm1-00-004" firstAttribute="leading" secondItem="Rm1-00-003" secondAttribute="leading" id="Rm1-00-099"/>
+                            <constraint firstItem="Rm1-00-004" firstAttribute="trailing" secondItem="Rm1-00-003" secondAttribute="trailing" id="Rm1-01-000"/>
+                            <constraint placeholder="YES" firstItem="Rm1-00-004" firstAttribute="bottom" secondItem="Rm1-00-003" secondAttribute="bottom" id="Rm1-00-097"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="contentStack" destination="Rm1-00-004" id="Rm1-01-001"/>
+                        <outlet property="playerView" destination="Rm1-00-006" id="Rm1-01-002"/>
+                        <outlet property="danmakuView" destination="Rm1-00-007" id="Rm1-01-003"/>
+                        <outlet property="controlsView" destination="Rm1-00-008" id="Rm1-01-004"/>
+                        <outlet property="titleLabel" destination="Rm1-00-011" id="Rm1-01-005"/>
+                        <outlet property="playButton" destination="Rm1-00-012" id="Rm1-01-006"/>
+                        <outlet property="danmakuButton" destination="Rm1-00-014" id="Rm1-01-007"/>
+                        <outlet property="fullscreenButton" destination="Rm1-00-015" id="Rm1-01-008"/>
+                        <outlet property="spinner" destination="Rm1-00-016" id="Rm1-01-009"/>
+                        <outlet property="errorView" destination="Rm1-00-017" id="Rm1-01-010"/>
+                        <outlet property="errorLabel" destination="Rm1-00-018" id="Rm1-01-011"/>
+                        <outlet property="panelView" destination="Rm1-00-020" id="Rm1-01-012"/>
+                        <outlet property="streamerLabel" destination="Rm1-00-023" id="Rm1-01-013"/>
+                        <outlet property="detailLabel" destination="Rm1-00-024" id="Rm1-01-014"/>
+                        <outlet property="followButton" destination="Rm1-00-025" id="Rm1-01-015"/>
+                        <outlet property="chatTableView" destination="Rm1-00-026" id="Rm1-01-016"/>
+                        <outlet property="inputField" destination="Rm1-00-028" id="Rm1-01-017"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Rm1-01-020" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <tapGestureRecognizer id="Rm1-00-030">
+                    <connections>
+                        <action selector="playerTapped:" destination="Rm1-00-001" id="Rm1-01-018"/>
+                    </connections>
+                </tapGestureRecognizer>
+            </objects>
+            <point key="canvasLocation" x="0" y="0"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="arrow.up.left.and.arrow.down.right" catalog="system" width="24" height="24"/>
+        <image name="paperplane.fill" catalog="system" width="24" height="24"/>
+        <image name="pause.fill" catalog="system" width="24" height="24"/>
+        <image name="text.bubble.fill" catalog="system" width="24" height="24"/>
+        <image name="xmark" catalog="system" width="24" height="24"/>
+        <systemColor name="labelColor">
+            <color white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondaryLabelColor">
+            <color white="0.24" alpha="0.6" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color white="0.95" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,261 @@
+{
+  "bannerIDs": [
+    "room-01",
+    "room-17",
+    "room-05",
+    "room-10",
+    "room-19"
+  ],
+  "categories": [
+    {
+      "id": "moba",
+      "name": "手遊",
+      "symbol": "gamecontroller.fill",
+      "channel": "game"
+    },
+    {
+      "id": "console",
+      "name": "主機遊戲",
+      "symbol": "tv.fill",
+      "channel": "game"
+    },
+    {
+      "id": "board",
+      "name": "棋牌桌遊",
+      "symbol": "dice.fill",
+      "channel": "game"
+    },
+    {
+      "id": "music",
+      "name": "音樂",
+      "symbol": "music.mic",
+      "channel": "entertainment"
+    },
+    {
+      "id": "talk",
+      "name": "聊天",
+      "symbol": "bubble.left.and.bubble.right.fill",
+      "channel": "entertainment"
+    },
+    {
+      "id": "travel",
+      "name": "戶外旅行",
+      "symbol": "figure.hiking",
+      "channel": "fun"
+    },
+    {
+      "id": "food",
+      "name": "美食",
+      "symbol": "fork.knife",
+      "channel": "fun"
+    },
+    {
+      "id": "pet",
+      "name": "寵物",
+      "symbol": "pawprint.fill",
+      "channel": "fun"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room-01",
+      "title": "深夜排位，今天上分",
+      "streamer": "小隆",
+      "categoryID": "moba",
+      "viewers": 128400,
+      "city": "台南",
+      "symbol": "gamecontroller.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
+    },
+    {
+      "id": "room-02",
+      "title": "新手教學：打野怎麼走",
+      "streamer": "阿宏",
+      "categoryID": "moba",
+      "viewers": 8650,
+      "city": "高雄",
+      "symbol": "gamecontroller.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8"
+    },
+    {
+      "id": "room-03",
+      "title": "五排缺一，來人！",
+      "streamer": "夜貓",
+      "categoryID": "moba",
+      "viewers": 23100,
+      "city": "台北",
+      "symbol": "gamecontroller.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8"
+    },
+    {
+      "id": "room-04",
+      "title": "女子戰隊練習賽",
+      "streamer": "Mia",
+      "categoryID": "moba",
+      "viewers": 41200,
+      "city": "台中",
+      "symbol": "gamecontroller.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
+    },
+    {
+      "id": "room-05",
+      "title": "魂系無傷挑戰 Day 12",
+      "streamer": "鐵頭",
+      "categoryID": "console",
+      "viewers": 96300,
+      "city": "新北",
+      "symbol": "tv.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8"
+    },
+    {
+      "id": "room-06",
+      "title": "開放世界慢慢逛",
+      "streamer": "豆漿",
+      "categoryID": "console",
+      "viewers": 5400,
+      "city": "桃園",
+      "symbol": "tv.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8"
+    },
+    {
+      "id": "room-07",
+      "title": "復古掌機之夜",
+      "streamer": "老派玩家",
+      "categoryID": "console",
+      "viewers": 1280,
+      "city": "嘉義",
+      "symbol": "tv.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
+    },
+    {
+      "id": "room-08",
+      "title": "圍棋復盤小教室",
+      "streamer": "黑白子",
+      "categoryID": "board",
+      "viewers": 3120,
+      "city": "新竹",
+      "symbol": "dice.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8"
+    },
+    {
+      "id": "room-09",
+      "title": "週五桌遊團",
+      "streamer": "骰子姐",
+      "categoryID": "board",
+      "viewers": 760,
+      "city": "台北",
+      "symbol": "dice.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8"
+    },
+    {
+      "id": "room-10",
+      "title": "木吉他點歌台",
+      "streamer": "小雨",
+      "categoryID": "music",
+      "viewers": 52700,
+      "city": "台北",
+      "symbol": "music.mic",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
+    },
+    {
+      "id": "room-11",
+      "title": "爵士鋼琴夜",
+      "streamer": "Leo",
+      "categoryID": "music",
+      "viewers": 18900,
+      "city": "高雄",
+      "symbol": "music.mic",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8"
+    },
+    {
+      "id": "room-12",
+      "title": "練團室直擊",
+      "streamer": "噪音樂團",
+      "categoryID": "music",
+      "viewers": 990,
+      "city": "台中",
+      "symbol": "music.mic",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8"
+    },
+    {
+      "id": "room-13",
+      "title": "下班聊聊天",
+      "streamer": "阿玲",
+      "categoryID": "talk",
+      "viewers": 27300,
+      "city": "新北",
+      "symbol": "bubble.left.and.bubble.right.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
+    },
+    {
+      "id": "room-14",
+      "title": "留學生的日常",
+      "streamer": "Kai",
+      "categoryID": "talk",
+      "viewers": 6800,
+      "city": "基隆",
+      "symbol": "bubble.left.and.bubble.right.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8"
+    },
+    {
+      "id": "room-15",
+      "title": "清晨登山看日出",
+      "streamer": "山羊",
+      "categoryID": "travel",
+      "viewers": 33800,
+      "city": "花蓮",
+      "symbol": "figure.hiking",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8"
+    },
+    {
+      "id": "room-16",
+      "title": "騎車環島第三天",
+      "streamer": "單車小胖",
+      "categoryID": "travel",
+      "viewers": 12100,
+      "city": "台東",
+      "symbol": "figure.hiking",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
+    },
+    {
+      "id": "room-17",
+      "title": "夜市從頭吃到尾",
+      "streamer": "吃貨阿德",
+      "categoryID": "food",
+      "viewers": 74500,
+      "city": "台南",
+      "symbol": "fork.knife",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8"
+    },
+    {
+      "id": "room-18",
+      "title": "在家做戚風蛋糕",
+      "streamer": "烘焙日記",
+      "categoryID": "food",
+      "viewers": 4300,
+      "city": "宜蘭",
+      "symbol": "fork.knife",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8"
+    },
+    {
+      "id": "room-19",
+      "title": "貓咪中途之家",
+      "streamer": "貓奴",
+      "categoryID": "pet",
+      "viewers": 61000,
+      "city": "台中",
+      "symbol": "pawprint.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
+    },
+    {
+      "id": "room-20",
+      "title": "柴犬散步直播",
+      "streamer": "柴柴",
+      "categoryID": "pet",
+      "viewers": 9100,
+      "city": "屏東",
+      "symbol": "pawprint.fill",
+      "streamURL": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8"
+    }
+  ]
+}

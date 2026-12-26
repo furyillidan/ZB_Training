@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Hm1-00-001">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--首頁-->
+        <scene sceneID="Hm1-00-026">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="Hm1-00-001" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="首頁" image="house.fill" catalog="system" id="Hm1-00-023"/>
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="Hm1-00-024">
+                        <rect key="frame" x="0.0" y="59.0" width="393.0" height="44.0"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="Hm1-00-002" kind="relationship" relationship="rootViewController" id="Hm1-00-025"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Hm1-00-027" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="0" y="0"/>
+        </scene>
+        <!--ZB 直播-->
+        <scene sceneID="Hm1-00-028">
+            <objects>
+                <viewController id="Hm1-00-002" customClass="HomeViewController" customModule="ZBLive" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Hm1-00-003">
+                        <rect key="frame" x="0.0" y="0.0" width="393.0" height="852.0"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Hm1-00-005" customClass="PageTitleView" customModule="ZBLive" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="103.0" width="393.0" height="44.0"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="Hm1-00-010"/>
+                                </constraints>
+                            </view>
+                            <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Hm1-00-006">
+                                <rect key="frame" x="0.0" y="147.0" width="393.0" height="622.0"/>
+                                <connections>
+                                    <segue destination="Hm1-00-007" kind="embed" identifier="pages" id="Hm1-00-011"/>
+                                </connections>
+                            </containerView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Hm1-00-004"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Hm1-00-005" firstAttribute="top" secondItem="Hm1-00-004" secondAttribute="top" id="Hm1-00-012"/>
+                            <constraint firstItem="Hm1-00-005" firstAttribute="leading" secondItem="Hm1-00-004" secondAttribute="leading" id="Hm1-00-013"/>
+                            <constraint firstItem="Hm1-00-005" firstAttribute="trailing" secondItem="Hm1-00-004" secondAttribute="trailing" id="Hm1-00-014"/>
+                            <constraint firstItem="Hm1-00-006" firstAttribute="top" secondItem="Hm1-00-005" secondAttribute="bottom" id="Hm1-00-015"/>
+                            <constraint firstItem="Hm1-00-006" firstAttribute="leading" secondItem="Hm1-00-003" secondAttribute="leading" id="Hm1-00-016"/>
+                            <constraint firstItem="Hm1-00-006" firstAttribute="trailing" secondItem="Hm1-00-003" secondAttribute="trailing" id="Hm1-00-017"/>
+                            <constraint firstItem="Hm1-00-006" firstAttribute="bottom" secondItem="Hm1-00-003" secondAttribute="bottom" id="Hm1-00-018"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="ZB 直播" id="Hm1-00-019">
+                        <barButtonItem key="rightBarButtonItem" title="搜尋" image="magnifyingglass" catalog="system" id="Hm1-00-020">
+                            <connections>
+                                <segue destination="Hm1-00-009" kind="show" id="Hm1-00-021"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="titleView" destination="Hm1-00-005" id="Hm1-00-022"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Hm1-00-029" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="700" y="0"/>
+        </scene>
+        <!--Page View Controller-->
+        <scene sceneID="Hm1-00-030">
+            <objects>
+                <pageViewController autoresizesArchivedViewToFullSize="NO" transitionStyle="scroll" navigationOrientation="horizontal" spineLocation="none" id="Hm1-00-007" sceneMemberID="viewController"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Hm1-00-031" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1400" y="0"/>
+        </scene>
+        <!--Recommend View Controller-->
+        <scene sceneID="Hm1-00-036">
+            <objects>
+                <collectionViewController storyboardIdentifier="Recommend" id="Hm1-00-008" customClass="RecommendViewController" customModule="ZBLive" customModuleProvider="target" sceneMemberID="viewController">
+                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" id="Hm1-00-032">
+                        <rect key="frame" x="0.0" y="0.0" width="393.0" height="852.0"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="Hm1-00-033">
+                            <size key="itemSize" width="128" height="128"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                        <cells/>
+                        <connections>
+                            <outlet property="dataSource" destination="Hm1-00-008" id="Hm1-00-034"/>
+                            <outlet property="delegate" destination="Hm1-00-008" id="Hm1-00-035"/>
+                        </connections>
+                    </collectionView>
+                </collectionViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Hm1-00-037" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2100" y="0"/>
+        </scene>
+        <!--搜尋-->
+        <scene sceneID="Hm1-00-043">
+            <objects>
+                <collectionViewController id="Hm1-00-009" customClass="SearchViewController" customModule="ZBLive" customModuleProvider="target" sceneMemberID="viewController">
+                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" id="Hm1-00-038">
+                        <rect key="frame" x="0.0" y="0.0" width="393.0" height="852.0"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="Hm1-00-040">
+                            <size key="itemSize" width="128" height="128"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                        <cells/>
+                        <connections>
+                            <outlet property="dataSource" destination="Hm1-00-009" id="Hm1-00-041"/>
+                            <outlet property="delegate" destination="Hm1-00-009" id="Hm1-00-042"/>
+                        </connections>
+                    </collectionView>
+                    <navigationItem key="navigationItem" title="搜尋" id="Hm1-00-039"/>
+                </collectionViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Hm1-00-044" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2800" y="0"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="house.fill" catalog="system" width="24" height="24"/>
+        <image name="magnifyingglass" catalog="system" width="24" height="24"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

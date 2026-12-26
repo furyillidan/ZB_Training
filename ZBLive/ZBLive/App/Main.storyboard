@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Mn1-00-001">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Main Tab Bar Controller-->
+        <scene sceneID="Mn1-00-011">
+            <objects>
+                <tabBarController id="Mn1-00-001" customClass="MainTabBarController" customModule="ZBLive" customModuleProvider="target" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="Mn1-00-006">
+                        <rect key="frame" x="0.0" y="0.0" width="393.0" height="49.0"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="Mn1-00-002" kind="relationship" relationship="viewControllers" id="Mn1-00-007"/>
+                        <segue destination="Mn1-00-003" kind="relationship" relationship="viewControllers" id="Mn1-00-008"/>
+                        <segue destination="Mn1-00-004" kind="relationship" relationship="viewControllers" id="Mn1-00-009"/>
+                        <segue destination="Mn1-00-005" kind="relationship" relationship="viewControllers" id="Mn1-00-010"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Mn1-00-012" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="0" y="0"/>
+        </scene>
+        <!--首頁-->
+        <scene sceneID="Mn1-00-014">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Home" id="Mn1-00-002" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="首頁" image="house.fill" catalog="system" id="Mn1-00-013"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Mn1-00-015" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="700" y="-180"/>
+        </scene>
+        <!--直播-->
+        <scene sceneID="Mn1-00-017">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Live" id="Mn1-00-003" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="直播" image="play.tv.fill" catalog="system" id="Mn1-00-016"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Mn1-00-018" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="700" y="-60"/>
+        </scene>
+        <!--追蹤-->
+        <scene sceneID="Mn1-00-020">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Follow" id="Mn1-00-004" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="追蹤" image="heart.fill" catalog="system" id="Mn1-00-019"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Mn1-00-021" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="700" y="60"/>
+        </scene>
+        <!--我的-->
+        <scene sceneID="Mn1-00-023">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Profile" id="Mn1-00-005" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="我的" image="person.fill" catalog="system" id="Mn1-00-022"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Mn1-00-024" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="700" y="180"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="heart.fill" catalog="system" width="24" height="24"/>
+        <image name="house.fill" catalog="system" width="24" height="24"/>
+        <image name="person.fill" catalog="system" width="24" height="24"/>
+        <image name="play.tv.fill" catalog="system" width="24" height="24"/>
+    </resources>
+</document>
