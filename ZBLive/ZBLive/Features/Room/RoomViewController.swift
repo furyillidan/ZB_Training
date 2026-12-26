@@ -75,7 +75,7 @@ final class RoomViewController: UIViewController {
             MainActor.assumeIsolated { self?.roomPlayer.resumeIfNeeded() }
         }
 
-        library.recordVisit(room.id)
+        if !room.isMine { library.recordVisit(room.id) }
         playerView.player = roomPlayer.player
         roomPlayer.onStateChange = { [weak self] state in self?.show(state) }
         show(.loading)
@@ -151,7 +151,8 @@ final class RoomViewController: UIViewController {
     private func showRoomInfo() {
         titleLabel.text = room.title
         streamerLabel.text = room.streamer
-        detailLabel.text = "\(ViewerCount.text(room.viewers)) 人在看 · \(room.city)"
+        detailLabel.text = room.isMine ? "從開播設定的觀看網址播放" : "\(ViewerCount.text(room.viewers)) 人在看 · \(room.city)"
+        followButton.isHidden = room.isMine
         showFollowState()
     }
 

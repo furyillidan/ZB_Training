@@ -18,6 +18,18 @@ struct Room: Codable, Hashable, Sendable {
     let streamURL: URL
 }
 
+extension Room {
+    private static let mineID = "my-live"
+
+    /// 自己開的直播，用設定裡的觀看網址
+    static func mine(streamURL: URL) -> Room {
+        Room(id: mineID, title: "我的直播", streamer: "我", categoryID: "", viewers: 0,
+             city: "", symbol: "video.fill", streamURL: streamURL)
+    }
+
+    var isMine: Bool { id == Self.mineID }
+}
+
 /// 一個分類，例如「手遊」（舊版的 AnchorGroup）
 struct LiveCategory: Codable, Hashable, Sendable {
     let id: String

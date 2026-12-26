@@ -1,13 +1,14 @@
 import UIKit
 
-/// 「我的」分頁：觀看紀錄、彈幕開關、版本
+/// 「我的」分頁：開播設定、觀看紀錄、彈幕開關、版本
 final class ProfileViewController: UITableViewController {
     private enum Row {
-        case history, clearHistory, danmaku, version
+        case broadcastSettings, watchMine, history, clearHistory, danmaku, version
     }
 
     private static let cellID = "Cell"
     private let sections: [(title: String, rows: [Row])] = [
+        ("開播", [.broadcastSettings, .watchMine]),
         ("觀看", [.history, .clearHistory]),
         ("播放", [.danmaku]),
         ("關於", [.version]),
@@ -45,6 +46,16 @@ final class ProfileViewController: UITableViewController {
         cell.selectionStyle = .none
 
         switch sections[indexPath.section].rows[indexPath.row] {
+        case .broadcastSettings:
+            content.text = "開播設定"
+            content.image = UIImage(systemName: "gearshape")
+            cell.accessoryType = .disclosureIndicator
+            cell.selectionStyle = .default
+        case .watchMine:
+            content.text = "看我的直播"
+            content.image = UIImage(systemName: "play.tv")
+            cell.accessoryType = .disclosureIndicator
+            cell.selectionStyle = .default
         case .history:
             content.text = "觀看紀錄"
             content.secondaryText = "\(library.historyIDs.count)"
@@ -80,6 +91,10 @@ final class ProfileViewController: UITableViewController {
     override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
         tableView.deselectRow(at: indexPath, animated: true)
         switch sections[indexPath.section].rows[indexPath.row] {
+        case .broadcastSettings:
+            present(BroadcastSettingsViewController.makeInNavigation(), animated: true)
+        case .watchMine:
+            watchMine()
         case .history:
             if let list = RoomListViewController.make(source: .history, title: "觀看紀錄") {
                 navigationController?.pushViewController(list, animated: true)
@@ -89,6 +104,16 @@ final class ProfileViewController: UITableViewController {
         case .danmaku, .version:
             break
         }
+    }
+
+    private func watchMine() {
+        if let url = BroadcastSettingsStore.load().playback {
+            openRoom(.mine(streamURL: url))
+            return
+        }
+        let alert = UIAlertController(title: "還沒填觀看網址", message: "先到「開播設定」填觀看網址，就能在這裡看自己的直播。", preferredStyle: .alert)
+        alert.addAction(UIAlertAction(title: "好", style: .cancel))
+        present(alert, animated: true)
     }
 
     private func confirmClearHistory() {

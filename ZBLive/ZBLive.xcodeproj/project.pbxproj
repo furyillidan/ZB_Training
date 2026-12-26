@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		C2000000000000000000A201 /* HaishinKit in Frameworks */ = {isa = PBXBuildFile; productRef = C2000000000000000000A203 /* HaishinKit */; };
+		C2000000000000000000A202 /* RTMPHaishinKit in Frameworks */ = {isa = PBXBuildFile; productRef = C2000000000000000000A204 /* RTMPHaishinKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		C2000000000000000000A103 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -39,6 +44,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C2000000000000000000A201 /* HaishinKit in Frameworks */,
+				C2000000000000000000A202 /* RTMPHaishinKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -90,6 +97,8 @@
 			);
 			name = ZBLive;
 			packageProductDependencies = (
+				C2000000000000000000A203 /* HaishinKit */,
+				C2000000000000000000A204 /* RTMPHaishinKit */,
 			);
 			productName = ZBLive;
 			productReference = C2000000000000000000A001 /* ZBLive.app */;
@@ -146,6 +155,9 @@
 			);
 			mainGroup = C2000000000000000000D001;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C2000000000000000000A200 /* XCRemoteSwiftPackageReference "HaishinKit.swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = C2000000000000000000D002 /* Products */;
 			projectDirPath = "";
@@ -265,6 +277,9 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "ZB 直播";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSCameraUsageDescription = "開播時要用相機拍攝直播畫面。";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "推流或觀看架在同一個 Wi-Fi 裡的直播伺服器。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "開播時要用麥克風收音。";
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -291,6 +306,9 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "ZB 直播";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSCameraUsageDescription = "開播時要用相機拍攝直播畫面。";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "推流或觀看架在同一個 Wi-Fi 裡的直播伺服器。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "開播時要用麥克風收音。";
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -366,6 +384,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C2000000000000000000A200 /* XCRemoteSwiftPackageReference "HaishinKit.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/HaishinKit/HaishinKit.swift";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 2.3.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C2000000000000000000A203 /* HaishinKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C2000000000000000000A200 /* XCRemoteSwiftPackageReference "HaishinKit.swift" */;
+			productName = HaishinKit;
+		};
+		C2000000000000000000A204 /* RTMPHaishinKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C2000000000000000000A200 /* XCRemoteSwiftPackageReference "HaishinKit.swift" */;
+			productName = RTMPHaishinKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = C20000000000000000000001 /* Project object */;
 }

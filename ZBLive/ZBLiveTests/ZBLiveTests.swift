@@ -77,6 +77,32 @@ final class ZBLiveTests: XCTestCase {
         XCTAssertFalse(UserLibrary(defaults: defaults).isDanmakuVisible)
     }
 
+    func testBroadcastSettings() {
+        let good = BroadcastSettings(ingestURL: " rtmp://mac.local/live\n", streamKey: " me ", playbackURL: "http://mac.local:8888/live/me/index.m3u8").trimmed
+        XCTAssertNil(good.problem)
+        XCTAssertEqual(good.streamKey, "me")
+        XCTAssertEqual(good.playback?.port, 8888)
+
+        func problem(_ change: (inout BroadcastSettings) -> Void) -> BroadcastSettings.Problem? {
+            var copy = good
+            change(&copy)
+            return copy.problem
+        }
+        for bad in ["", "https://mac.local/live", "rtmp://mac.local", "rtmp://mac.local/", "rtmp:///live"] {
+            XCTAssertEqual(problem { $0.ingestURL = bad }, .ingestURL, bad)
+        }
+        XCTAssertNil(problem { $0.ingestURL = "rtmps://live.example.com:443/app" })
+        XCTAssertEqual(problem { $0.streamKey = "" }, .streamKey)
+        XCTAssertEqual(problem { $0.playbackURL = "rtmp://mac.local/live/me" }, .playbackURL)
+        XCTAssertNil(problem { $0.playbackURL = "" })
+    }
+
+    func testLiveDuration() {
+        XCTAssertEqual(LiveDuration.text(-3), "00:00")
+        XCTAssertEqual(LiveDuration.text(65), "01:05")
+        XCTAssertEqual(LiveDuration.text(3_725), "1:02:05")
+    }
+
     func testMyMessage() {
         XCTAssertNil(ChatMessage.mine(" \n "))
         XCTAssertEqual(ChatMessage.mine(" 嗨 ")?.text, "嗨")

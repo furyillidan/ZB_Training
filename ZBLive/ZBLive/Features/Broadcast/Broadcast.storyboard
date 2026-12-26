@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Bc1-00-001">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Broadcast View Controller-->
+        <scene sceneID="Bc1-01-000">
+            <objects>
+                <viewController id="Bc1-00-001" customClass="BroadcastViewController" customModule="ZBLive" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Bc1-00-002">
+                        <rect key="frame" x="0.0" y="0.0" width="393.0" height="852.0"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" clipsSubviews="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-004">
+                                <rect key="frame" x="0.0" y="0.0" width="393.0" height="852.0"/>
+                                <color key="backgroundColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-005">
+                                <rect key="frame" x="8.0" y="63.0" width="44.0" height="44.0"/>
+                                <accessibility key="accessibilityConfiguration" label="關閉"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="44" id="Bc1-00-029"/>
+                                    <constraint firstAttribute="height" constant="44" id="Bc1-00-030"/>
+                                </constraints>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" image="xmark" catalog="system"/>
+                                <connections>
+                                    <action selector="closeTapped:" destination="Bc1-00-001" eventType="touchUpInside" id="Bc1-00-031"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="準備中…" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-006">
+                                <rect key="frame" x="150.0" y="75.0" width="93.0" height="20.5"/>
+                                <fontDescription key="fontDescription" style="headline"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-007">
+                                <rect key="frame" x="341.0" y="63.0" width="44.0" height="44.0"/>
+                                <accessibility key="accessibilityConfiguration" label="開播設定"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="44" id="Bc1-00-032"/>
+                                    <constraint firstAttribute="height" constant="44" id="Bc1-00-033"/>
+                                </constraints>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" image="gearshape.fill" catalog="system"/>
+                                <connections>
+                                    <segue destination="Bc1-00-014" kind="presentation" identifier="settings" id="Bc1-00-041"/>
+                                </connections>
+                            </button>
+                            <stackView hidden="YES" opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-008">
+                                <rect key="frame" x="66.0" y="390.0" width="260.0" height="66.0"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="說明" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-009">
+                                        <rect key="frame" x="0.0" y="0.0" width="260.0" height="22.0"/>
+                                        <fontDescription key="fontDescription" style="body"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-010">
+                                        <rect key="frame" x="70.0" y="32.0" width="120.0" height="34.0"/>
+                                        <state key="normal" title="打開系統設定"/>
+                                        <connections>
+                                            <action selector="openSettingsTapped:" destination="Bc1-00-001" eventType="touchUpInside" id="Bc1-00-025"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-011">
+                                <rect key="frame" x="24.0" y="743.0" width="52.0" height="52.0"/>
+                                <accessibility key="accessibilityConfiguration" label="切換鏡頭"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="52" id="Bc1-00-035"/>
+                                    <constraint firstAttribute="height" constant="52" id="Bc1-00-036"/>
+                                </constraints>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" image="arrow.triangle.2.circlepath.camera.fill" catalog="system"/>
+                                <connections>
+                                    <action selector="flipTapped:" destination="Bc1-00-001" eventType="touchUpInside" id="Bc1-00-037"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-012">
+                                <rect key="frame" x="116.5" y="744.0" width="160.0" height="50.0"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="160" id="Bc1-00-026"/>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="50" id="Bc1-00-027"/>
+                                </constraints>
+                                <state key="normal" title="開始直播"/>
+                                <connections>
+                                    <action selector="liveTapped:" destination="Bc1-00-001" eventType="touchUpInside" id="Bc1-00-028"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-013">
+                                <rect key="frame" x="317.0" y="743.0" width="52.0" height="52.0"/>
+                                <accessibility key="accessibilityConfiguration" label="靜音"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="52" id="Bc1-00-038"/>
+                                    <constraint firstAttribute="height" constant="52" id="Bc1-00-039"/>
+                                </constraints>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" image="mic.fill" catalog="system"/>
+                                <connections>
+                                    <action selector="muteTapped:" destination="Bc1-00-001" eventType="touchUpInside" id="Bc1-00-040"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Bc1-00-003"/>
+                        <color key="backgroundColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="Bc1-00-004" firstAttribute="top" secondItem="Bc1-00-002" secondAttribute="top" id="Bc1-00-042"/>
+                            <constraint firstItem="Bc1-00-004" firstAttribute="leading" secondItem="Bc1-00-002" secondAttribute="leading" id="Bc1-00-043"/>
+                            <constraint firstItem="Bc1-00-004" firstAttribute="bottom" secondItem="Bc1-00-002" secondAttribute="bottom" id="Bc1-00-044"/>
+                            <constraint firstItem="Bc1-00-004" firstAttribute="trailing" secondItem="Bc1-00-002" secondAttribute="trailing" id="Bc1-00-045"/>
+                            <constraint firstItem="Bc1-00-005" firstAttribute="top" secondItem="Bc1-00-003" secondAttribute="top" constant="4" id="Bc1-00-046"/>
+                            <constraint firstItem="Bc1-00-005" firstAttribute="leading" secondItem="Bc1-00-003" secondAttribute="leading" constant="8" id="Bc1-00-047"/>
+                            <constraint firstItem="Bc1-00-006" firstAttribute="centerX" secondItem="Bc1-00-002" secondAttribute="centerX" id="Bc1-00-048"/>
+                            <constraint firstItem="Bc1-00-006" firstAttribute="centerY" secondItem="Bc1-00-005" secondAttribute="centerY" id="Bc1-00-049"/>
+                            <constraint firstItem="Bc1-00-006" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="Bc1-00-005" secondAttribute="trailing" constant="8" id="Bc1-00-050"/>
+                            <constraint firstItem="Bc1-00-003" firstAttribute="trailing" secondItem="Bc1-00-007" secondAttribute="trailing" constant="8" id="Bc1-00-051"/>
+                            <constraint firstItem="Bc1-00-007" firstAttribute="centerY" secondItem="Bc1-00-005" secondAttribute="centerY" id="Bc1-00-052"/>
+                            <constraint firstItem="Bc1-00-008" firstAttribute="centerX" secondItem="Bc1-00-002" secondAttribute="centerX" id="Bc1-00-053"/>
+                            <constraint firstItem="Bc1-00-008" firstAttribute="centerY" secondItem="Bc1-00-002" secondAttribute="centerY" id="Bc1-00-054"/>
+                            <constraint firstItem="Bc1-00-002" firstAttribute="width" relation="greaterThanOrEqual" secondItem="Bc1-00-008" secondAttribute="width" constant="80" id="Bc1-00-055"/>
+                            <constraint firstItem="Bc1-00-012" firstAttribute="centerX" secondItem="Bc1-00-002" secondAttribute="centerX" id="Bc1-00-056"/>
+                            <constraint firstItem="Bc1-00-003" firstAttribute="bottom" secondItem="Bc1-00-012" secondAttribute="bottom" constant="24" id="Bc1-00-057"/>
+                            <constraint firstItem="Bc1-00-011" firstAttribute="leading" secondItem="Bc1-00-003" secondAttribute="leading" constant="24" id="Bc1-00-058"/>
+                            <constraint firstItem="Bc1-00-011" firstAttribute="centerY" secondItem="Bc1-00-012" secondAttribute="centerY" id="Bc1-00-059"/>
+                            <constraint firstItem="Bc1-00-003" firstAttribute="trailing" secondItem="Bc1-00-013" secondAttribute="trailing" constant="24" id="Bc1-00-060"/>
+                            <constraint firstItem="Bc1-00-013" firstAttribute="centerY" secondItem="Bc1-00-012" secondAttribute="centerY" id="Bc1-00-061"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="previewContainer" destination="Bc1-00-004" id="Bc1-00-062"/>
+                        <outlet property="statusLabel" destination="Bc1-00-006" id="Bc1-00-063"/>
+                        <outlet property="settingsButton" destination="Bc1-00-007" id="Bc1-00-064"/>
+                        <outlet property="flipButton" destination="Bc1-00-011" id="Bc1-00-065"/>
+                        <outlet property="muteButton" destination="Bc1-00-013" id="Bc1-00-066"/>
+                        <outlet property="liveButton" destination="Bc1-00-012" id="Bc1-00-067"/>
+                        <outlet property="messageView" destination="Bc1-00-008" id="Bc1-00-068"/>
+                        <outlet property="messageLabel" destination="Bc1-00-009" id="Bc1-00-069"/>
+                        <outlet property="openSettingsButton" destination="Bc1-00-010" id="Bc1-00-070"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Bc1-01-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="0" y="0"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="Bc1-01-002">
+            <objects>
+                <navigationController storyboardIdentifier="BroadcastSettings" automaticallyAdjustsScrollViewInsets="NO" id="Bc1-00-014" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="Bc1-00-098">
+                        <rect key="frame" x="0.0" y="59.0" width="393.0" height="44.0"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="Bc1-00-015" kind="relationship" relationship="rootViewController" id="Bc1-00-099"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Bc1-01-003" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="700" y="0"/>
+        </scene>
+        <!--開播設定-->
+        <scene sceneID="Bc1-01-004">
+            <objects>
+                <viewController id="Bc1-00-015" customClass="BroadcastSettingsViewController" customModule="ZBLive" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Bc1-00-016">
+                        <rect key="frame" x="0.0" y="0.0" width="393.0" height="852.0"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" keyboardDismissMode="interactive" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-018">
+                                <rect key="frame" x="0.0" y="103.0" width="393.0" height="715.0"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-019">
+                                        <rect key="frame" x="20.0" y="20.0" width="353.0" height="290.0"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="推流網址" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-071">
+                                                <rect key="frame" x="0.0" y="0.0" width="353.0" height="20.5"/>
+                                                <fontDescription key="fontDescription" style="headline"/>
+                                                <color key="textColor" systemColor="labelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="rtmp://主機/live" textAlignment="natural" adjustsFontForContentSizeCategory="YES" minimumFontSize="14" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-020">
+                                                <rect key="frame" x="0.0" y="28.5" width="353.0" height="36.0"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="36" id="Bc1-00-072"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" style="body"/>
+                                                <textInputTraits key="textInputTraits" autocapitalizationType="none" autocorrectionType="no" spellCheckingType="no" smartDashesType="no" smartQuotesType="no" keyboardType="URL"/>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="串流金鑰" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-073">
+                                                <rect key="frame" x="0.0" y="72.5" width="353.0" height="20.5"/>
+                                                <fontDescription key="fontDescription" style="headline"/>
+                                                <color key="textColor" systemColor="labelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="由直播平台提供" textAlignment="natural" adjustsFontForContentSizeCategory="YES" minimumFontSize="14" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-021">
+                                                <rect key="frame" x="0.0" y="101.0" width="353.0" height="36.0"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="36" id="Bc1-00-074"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" style="body"/>
+                                                <textInputTraits key="textInputTraits" autocapitalizationType="none" autocorrectionType="no" spellCheckingType="no" smartDashesType="no" smartQuotesType="no" keyboardType="default" secureTextEntry="YES"/>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="金鑰只存在這支手機的鑰匙圈。不要給別人，拿到的人可以用你的名義開播。" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-075">
+                                                <rect key="frame" x="0.0" y="145.0" width="353.0" height="32.0"/>
+                                                <fontDescription key="fontDescription" style="footnote"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="觀看網址（可不填）" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-076">
+                                                <rect key="frame" x="0.0" y="185.0" width="353.0" height="20.5"/>
+                                                <fontDescription key="fontDescription" style="headline"/>
+                                                <color key="textColor" systemColor="labelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="https://主機/…/index.m3u8" textAlignment="natural" adjustsFontForContentSizeCategory="YES" minimumFontSize="14" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-022">
+                                                <rect key="frame" x="0.0" y="213.5" width="353.0" height="36.0"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="36" id="Bc1-00-077"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" style="body"/>
+                                                <textInputTraits key="textInputTraits" autocapitalizationType="none" autocorrectionType="no" spellCheckingType="no" smartDashesType="no" smartQuotesType="no" keyboardType="URL"/>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="觀眾看的 HLS 網址。填了就能在「我的 › 看我的直播」播放。" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bc1-00-078">
+                                                <rect key="frame" x="0.0" y="257.5" width="353.0" height="32.0"/>
+                                                <fontDescription key="fontDescription" style="footnote"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="Bc1-00-019" firstAttribute="top" secondItem="Bc1-00-023" secondAttribute="top" constant="20" id="Bc1-00-079"/>
+                                    <constraint firstItem="Bc1-00-019" firstAttribute="leading" secondItem="Bc1-00-023" secondAttribute="leading" constant="20" id="Bc1-00-080"/>
+                                    <constraint firstItem="Bc1-00-023" firstAttribute="trailing" secondItem="Bc1-00-019" secondAttribute="trailing" constant="20" id="Bc1-00-081"/>
+                                    <constraint firstItem="Bc1-00-023" firstAttribute="bottom" secondItem="Bc1-00-019" secondAttribute="bottom" constant="20" id="Bc1-00-082"/>
+                                    <constraint firstItem="Bc1-00-024" firstAttribute="width" secondItem="Bc1-00-019" secondAttribute="width" constant="40" id="Bc1-00-083"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="Bc1-00-023"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="Bc1-00-024"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Bc1-00-017"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Bc1-00-018" firstAttribute="top" secondItem="Bc1-00-017" secondAttribute="top" id="Bc1-00-084"/>
+                            <constraint firstItem="Bc1-00-018" firstAttribute="leading" secondItem="Bc1-00-017" secondAttribute="leading" id="Bc1-00-085"/>
+                            <constraint firstItem="Bc1-00-018" firstAttribute="trailing" secondItem="Bc1-00-017" secondAttribute="trailing" id="Bc1-00-086"/>
+                            <constraint placeholder="YES" firstItem="Bc1-00-018" firstAttribute="bottom" secondItem="Bc1-00-017" secondAttribute="bottom" id="Bc1-00-087"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="開播設定" id="Bc1-00-088">
+                        <barButtonItem key="leftBarButtonItem" title="取消" id="Bc1-00-089">
+                            <connections>
+                                <action selector="cancelTapped:" destination="Bc1-00-015" id="Bc1-00-090"/>
+                            </connections>
+                        </barButtonItem>
+                        <barButtonItem key="rightBarButtonItem" title="儲存" style="done" id="Bc1-00-091">
+                            <connections>
+                                <action selector="saveTapped:" destination="Bc1-00-015" id="Bc1-00-092"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="scrollView" destination="Bc1-00-018" id="Bc1-00-093"/>
+                        <outlet property="ingestField" destination="Bc1-00-020" id="Bc1-00-094"/>
+                        <outlet property="keyField" destination="Bc1-00-021" id="Bc1-00-095"/>
+                        <outlet property="playbackField" destination="Bc1-00-022" id="Bc1-00-096"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Bc1-01-005" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1400" y="0"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="arrow.triangle.2.circlepath.camera.fill" catalog="system" width="24" height="24"/>
+        <image name="gearshape" catalog="system" width="24" height="24"/>
+        <image name="gearshape.fill" catalog="system" width="24" height="24"/>
+        <image name="mic.fill" catalog="system" width="24" height="24"/>
+        <image name="xmark" catalog="system" width="24" height="24"/>
+        <systemColor name="labelColor">
+            <color white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondaryLabelColor">
+            <color white="0.24" alpha="0.6" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

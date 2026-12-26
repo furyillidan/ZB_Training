@@ -10,33 +10,33 @@
     </dependencies>
     <scenes>
         <!--直播-->
-        <scene sceneID="ive-00-006">
+        <scene sceneID="ive-00-011">
             <objects>
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="ive-00-001" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="直播" image="play.tv.fill" catalog="system" id="ive-00-003"/>
+                    <tabBarItem key="tabBarItem" title="直播" image="play.tv.fill" catalog="system" id="ive-00-008"/>
                     <toolbarItems/>
-                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" largeTitles="YES" id="ive-00-004">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" largeTitles="YES" id="ive-00-009">
                         <rect key="frame" x="0.0" y="59.0" width="393.0" height="44.0"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
                     <connections>
-                        <segue destination="ive-00-002" kind="relationship" relationship="rootViewController" id="ive-00-005"/>
+                        <segue destination="ive-00-002" kind="relationship" relationship="rootViewController" id="ive-00-010"/>
                     </connections>
                 </navigationController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="ive-00-007" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ive-00-012" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="0" y="0"/>
         </scene>
         <!--直播-->
-        <scene sceneID="ive-00-013">
+        <scene sceneID="ive-00-018">
             <objects>
                 <collectionViewController id="ive-00-002" customClass="RoomListViewController" customModule="ZBLive" customModuleProvider="target" sceneMemberID="viewController">
-                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" id="ive-00-008">
+                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" id="ive-00-013">
                         <rect key="frame" x="0.0" y="0.0" width="393.0" height="852.0"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
-                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="ive-00-010">
+                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="ive-00-015">
                             <size key="itemSize" width="128" height="128"/>
                             <size key="headerReferenceSize" width="0.0" height="0.0"/>
                             <size key="footerReferenceSize" width="0.0" height="0.0"/>
@@ -44,19 +44,34 @@
                         </collectionViewFlowLayout>
                         <cells/>
                         <connections>
-                            <outlet property="dataSource" destination="ive-00-002" id="ive-00-011"/>
-                            <outlet property="delegate" destination="ive-00-002" id="ive-00-012"/>
+                            <outlet property="dataSource" destination="ive-00-002" id="ive-00-016"/>
+                            <outlet property="delegate" destination="ive-00-002" id="ive-00-017"/>
                         </connections>
                     </collectionView>
-                    <navigationItem key="navigationItem" title="直播" id="ive-00-009"/>
+                    <navigationItem key="navigationItem" title="直播" id="ive-00-014">
+                        <barButtonItem key="rightBarButtonItem" title="開播" image="video.badge.plus" catalog="system" id="ive-00-004">
+                            <connections>
+                                <segue destination="ive-00-003" kind="presentation" modalPresentationStyle="fullScreen" id="ive-00-005"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
                 </collectionViewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="ive-00-014" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ive-00-019" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="700" y="0"/>
+        </scene>
+        <!--Broadcast-->
+        <scene sceneID="ive-00-006">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Broadcast" id="ive-00-003" sceneMemberID="viewController"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ive-00-007" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1400" y="0"/>
         </scene>
     </scenes>
     <resources>
         <image name="play.tv.fill" catalog="system" width="24" height="24"/>
+        <image name="video.badge.plus" catalog="system" width="24" height="24"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
